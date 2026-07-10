@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Claude SEO Team",
+  "version": "1.0.0",
+  "description": "Deploy a team of 5 specialist SEO agents powered by Claude — keyword research, competitor analysis, content briefs, technical audits, and link building.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Claude SEO Team"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://api.anthropic.com/*"]
+}
